@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Back office — Injanda Trading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%230f1b2d'/%3E%3Cpath d='M19 8h10v15.2L19 29.5z' fill='%23fff'/%3E%3Cpath d='M19 33.3l10-6.3V40H19z' fill='%23e8541e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" onerror="this.onerror=null;var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.8/dist/umd/supabase.min.js';document.head.appendChild(s)"></script>
+</head>
+<body class="ad-page">
+
+<!-- Loading screen -->
+<div class="boot" id="boot"><div class="spin"></div><p>Loading back office…</p></div>
+
+<!-- Login gate (administrators only) -->
+<section class="gate" id="gate" hidden>
+  <form class="gate-card" id="gateForm" autocomplete="on">
+    <div class="gate-brand"><span class="ad-mark">I</span><div><b>Injanda back office</b><small>Administrators only</small></div></div>
+    <h1>Log in</h1>
+    <p class="muted">Use your administrator username and password.</p>
+    <label>Username<input class="ad-in" name="user" autocomplete="username" required></label>
+    <label>Password<input class="ad-in" name="pass" type="password" autocomplete="current-password" required></label>
+    <p class="err" id="gErr"></p>
+    <button class="btn block" id="gBtn">Log in</button>
+    <a class="gate-back" href="index.html">Back to the shop</a>
+  </form>
+</section>
+
+<!-- Back office -->
+<div class="admin" id="admin" hidden></div>
+
+<!-- Dialogs & notifications -->
+<div class="adlg" id="adlg"><div class="adlg-box" id="adlgBox"></div></div>
+<div class="toasts" id="toasts"></div>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="admin-core.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
